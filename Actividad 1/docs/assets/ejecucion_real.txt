@@ -1,0 +1,38 @@
+Actividad 1 - Búsqueda semántica local con FAISS
+==========================================================
+Modelo de embeddings: all-MiniLM-L6-v2
+Dimensión de embeddings: 384
+Documentos indexados: 5
+Vectores almacenados en FAISS: 5
+Índice FAISS: IndexFlatL2
+
+Consulta: "un perro está jugando cerca del mar"
+Resultado #1
+  Índice FAISS: 2
+  Distancia L2: 0.7626
+  Frase recuperada: Un perro corre feliz por la playa mientras las olas rompen suavemente.
+
+Consulta: "nuevas técnicas de computación cuántica para problemas difíciles"
+Resultado #1
+  Índice FAISS: 1
+  Distancia L2: 0.9214
+  Frase recuperada: Los algoritmos cuánticos prometen cambiar la forma en que resolvemos problemas complejos.
+
+Consulta: "misterios ocultos en obras y movimientos artísticos"
+Resultado #1
+  Índice FAISS: 3
+  Distancia L2: 0.8183
+  Frase recuperada: La historia del arte está llena de secretos que aún no hemos descubierto.
+
+Consulta: "una bebida aromática recuerda momentos de la niñez"
+Resultado #1
+  Índice FAISS: 4
+  Distancia L2: 1.4822
+  Frase recuperada: El café colombiano tiene un aroma que despierta recuerdos de infancia.
+
+Consulta: "la salida del sol ilumina un paisaje de montaña"
+Resultado #1
+  Índice FAISS: 0
+  Distancia L2: 0.8460
+  Frase recuperada: El amanecer en la montaña revela colores que no existen en la ciudad.
+
